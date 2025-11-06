@@ -1,0 +1,25 @@
+.menuArriba  li{
+  color: red;
+  display: inline;
+  Padding: 10 Px;
+
+}
+.menuArriba li:hover {
+    background-color: skyblue;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+}
+input[ type="text"]{
+     padding: 10px;
+     display: block;
+}
+input[ type="submit"]{
+     margin-top: 20px;
+     padding: 5px;
+     border-radius: 5px;
+     color: rgb(19, 121, 44);
+}
+
+
+
